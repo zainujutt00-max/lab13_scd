@@ -1,0 +1,7 @@
+target/
+nbproject/private/
+*.class
+*.jar
+*.war
+!tomcat-deploy/.gitkeep
+.DS_Store
